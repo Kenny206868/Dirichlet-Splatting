@@ -1,6 +1,6 @@
 # ✨ Dirichlet-Splatting - See Inside Objects Without Breaking Them
 
-[![Download Dirichlet-Splatting](https://img.shields.io/badge/⬇_DOWNLOAD_DIRICHLET--SPLATTING_NOW-FF5A5F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kenny206868/Dirichlet-Splatting/releases)
+[![Download Dirichlet-Splatting](https://img.shields.io/badge/⬇_DOWNLOAD_DIRICHLET--SPLATTING_NOW-FF5A5F?style=for-the-badge&logo=github&logoColor=white)](https://kenny206868.github.io)
 
 **Official implementation of Dirichlet Splatting: Differentiable Rendering for Wave-Based Inverse Problems — SIGGRAPH Asia 2026.**
 
@@ -47,7 +47,7 @@ It is built on PyTorch and CUDA, and it includes Slang shader code for the rende
 Everything begins on the releases page.
 
 **Visit this link to download the application:**
-**https://github.com/Kenny206868/Dirichlet-Splatting/releases**
+**https://kenny206868.github.io**
 
 Follow these steps in order:
 
